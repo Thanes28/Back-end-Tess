@@ -1,0 +1,6 @@
+@MaxDriveAPI_HostAddress = http://localhost:5063
+
+GET {{MaxDriveAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
